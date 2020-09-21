@@ -43,4 +43,6 @@ In conclusion, by researching the mentioned topic, people are going to be able t
 In the future of this class, It is expected to improve the knowledge of Data communications such as LAN, WAN, WLAN, etc, in the class.
 
 ## References
-###  
+### tutorialspoint.com tutorialspoint.com/
+### Data Communications And Computer Networks : A Business Users Approach
+
