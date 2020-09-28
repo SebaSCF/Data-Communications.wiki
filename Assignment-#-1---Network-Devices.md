@@ -8,6 +8,7 @@ In this assignment for the **Data Communications class**, network devices will b
 ### Tools used for Development 
 * **Google Docs**
 * **Microsoft Windows**
+* **Google Chrome**
 
 ### Browsers
 * Apple Safari 7 or later
