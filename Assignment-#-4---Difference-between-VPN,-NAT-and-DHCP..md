@@ -45,9 +45,9 @@ In conclusion, by researching the mentioned topic, people are going to be able t
 In the future of this class, It is expected to improve the knowledge of Data communications, which is one of the reasons for this topic to be researched and studied.
 
 ## References
-### networkworld [solt](https://www.networkworld.es/)
-### xatakamovi [data](https://www.xatakamovil.com/)
-### welivesecurity [dat](https://www.welivesecurity.com/)
+### networkworld [networkworld](https://www.networkworld.es/)
+### xatakamovi [xatakamovi](https://www.xatakamovil.com/)
+### welivesecurity [welivesecurity](https://www.welivesecurity.com/)
 ### Data Communications And Computer Networks : A Business Users Approach
 ![book1](https://img.textbookx.com/images/medium/34/9781305116634.jpg)
 
